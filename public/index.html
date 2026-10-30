@@ -1001,10 +1001,13 @@ document.getElementById("drCrawl").onclick=async function(){
   if(!web){ document.getElementById("drSeo").textContent="Add or find a website first."; return; }
   var el=document.getElementById("drSeo"); el.innerHTML='<span style="color:#64748b">Discovering pages on '+esc(web)+'…</span>';
   try{
-    var res=await SEO.crawlSite(web,{ max:150, concurrency:6, psiKey:window.__PSI||"", industry:seoIndustryFor(b), render:(window.__RENDER?renderPage:null),
+    var res=await SEO.crawlSite(web,{ max:500, concurrency:6, psiKey:window.__PSI||"", industry:seoIndustryFor(b), render:(window.__RENDER?renderPage:null),
       places:function(q,o){ return api("/api/places?q="+encodeURIComponent(q||"")+"&phone="+encodeURIComponent((o&&o.phone)||"")+"&address="+encodeURIComponent((o&&o.address)||"")).catch(function(){return null;}); },
       onProgress:function(d,t,u){ el.innerHTML='<span style="color:#64748b">Crawling… audited <b>'+d+'</b> of '+t+' pages<br><span style="font-size:12px">'+esc(String(u||'').slice(0,60))+'</span></span>'; } });
     if(!res || res.error){ el.innerHTML='<span style="color:#EF5350">Crawl failed — '+esc((res&&res.error)||'the site blocked automated access or has no crawlable pages.')+'</span>'; return; }
+    // An incomplete crawl (pages that would not load, links not checked, over the page limit) has no score: show the
+    // report with its reason, and keep the shop's last real grade.
+    if(res.complete===false){ el.innerHTML='<span style="color:#EF5350">Crawl incomplete — no score issued: '+esc((res.incomplete||[]).join('; '))+'. Run it again.</span>'; openSeoReport(res, b.id, b.name); return; }
     var s=(res.siteScore==null?null:res.siteScore), g=seoGrade(s);
     var saved=await guard(api("/api/shops/"+b.id+"/audit",{method:"POST",body:{report:res,score:s,grade:g}}),"Save failed");
     Object.assign(b,saved);
@@ -1200,14 +1203,14 @@ function seoIndustryFor(b){ if(!b) return "general"; var t=((b.category||"")+" "
 // The client whose website is this URL (for crawls started from the SEO tool rather than a client drawer).
 function bizForUrl(u){ var h=function(x){ try{ return new URL(/^https?:\/\//i.test(x)?x:"https://"+x).hostname.replace(/^www\./,"").toLowerCase(); }catch(e){ return ""; } }; var k=h(u); if(!k) return null;
   return (state.businesses||[]).find(function(b){ return b.web&&h(b.web)===k; })||null; }
-function renderPage(u){ return fetch('/api/render?url='+encodeURIComponent(u)).then(function(r){ return r.ok?r.text():null; }).catch(function(){ return null; }); }
+function renderPage(u){ return SEO.apiFetch('/api/render?url='+encodeURIComponent(u),60000).then(function(r){ return r.ok?r.text():null; }).catch(function(){ return null; }); }
 document.getElementById("seoCrawl").onclick=async function(){
   if(!window.SEO){toast("SEO engine still loading");return;}
   var url=document.getElementById("seoUrl").value.trim(); if(!url){toast("Enter a website");return;}
   var body=document.getElementById("seoBody");
   body.innerHTML='<div class="hint" style="color:#64748b">Discovering pages on '+esc(url)+'…</div>';
   try{
-    var res=await SEO.crawlSite(url,{ max:150, concurrency:6, psiKey:window.__PSI||"", industry:seoIndustryFor(bizForUrl(url)), render:(window.__RENDER?renderPage:null),
+    var res=await SEO.crawlSite(url,{ max:500, concurrency:6, psiKey:window.__PSI||"", industry:seoIndustryFor(bizForUrl(url)), render:(window.__RENDER?renderPage:null),
       places:function(q,o){ return api("/api/places?q="+encodeURIComponent(q||"")+"&phone="+encodeURIComponent((o&&o.phone)||"")+"&address="+encodeURIComponent((o&&o.address)||"")).catch(function(){return null;}); },
       onProgress:function(d,t,u){ body.innerHTML='<div class="hint" style="color:#64748b">Crawling… audited <b>'+d+'</b> of '+t+' pages<br><span style="font-size:12px">'+esc(String(u||'').slice(0,70))+'</span></div>'; } });
     seoState={mode:'site',siteResult:res,report:null,name:(res&&res.root)||url};

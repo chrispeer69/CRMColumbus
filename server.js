@@ -582,7 +582,8 @@ const PAGE_HEADERS = {
   'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language': 'en-US,en;q=0.9',
   'Upgrade-Insecure-Requests': '1', 'Sec-Fetch-Dest': 'document', 'Sec-Fetch-Mode': 'navigate', 'Sec-Fetch-Site': 'none',
 };
-app.get('/api/proxy', requireAuth, rateLimit({ windowMs: 60000, max: 120 }), async (req, res) => {
+// Limits sized for a 500-page crawl; the SEO engine waits out a 429 and asks again, so a limit never cuts a crawl short.
+app.get('/api/proxy', requireAuth, rateLimit({ windowMs: 60000, max: 300 }), async (req, res) => {
   const target = req.query.url;
   if (!target) return res.status(400).send('missing url');
   const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 15000);
@@ -634,7 +635,7 @@ const KEEP_HEADERS = ['server', 'x-powered-by', 'cf-ray', 'cf-cache-status', 'x-
   'via', 'x-kinsta-cache', 'x-wpe-backend', 'wpe-backend', 'x-litespeed-cache', 'x-sucuri-id', 'x-github-request-id', 'x-wix-request-id', 'x-shopify-stage',
   'x-squarespace-served-by', 'cache-control', 'last-modified', 'x-robots-tag', 'strict-transport-security', 'content-type', 'content-length', 'content-encoding', 'link'];
 function pickHeaders(h) { const o = {}; KEEP_HEADERS.forEach(k => { const v = h.get(k); if (v) o[k] = String(v).slice(0, 300); }); return o; }
-app.post('/api/linkcheck', requireAuth, rateLimit({ windowMs: 60000, max: 60 }), async (req, res) => {
+app.post('/api/linkcheck', requireAuth, rateLimit({ windowMs: 60000, max: 120 }), async (req, res) => {
   const list = [...new Set((Array.isArray(req.body && req.body.urls) ? req.body.urls : []).map(String).filter(u => /^https?:\/\//i.test(u)))].slice(0, 60);
   const results = []; let i = 0;
   await Promise.all(Array.from({ length: 6 }, async () => { while (i < list.length) { const u = list[i++]; results.push(await linkCheck(u)); } }));
