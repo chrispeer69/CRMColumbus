@@ -16,7 +16,7 @@
   :root{
     --ink:#10151b; --panel:#1a212a; --panel2:#232d38; --line:#31404f;
     --text:#eaf0f5; --muted:#93a5b5;
-    --towing:#4FC3F7; --body:#EF5350; --repair:#2FBF71; --other:#B0BEC5;
+    --towing:#4FC3F7; --body:#EF5350; --repair:#2FBF71; --other:#B0BEC5; --dealer:#B388FF;
     --visited:#F5E17A; --follow:#FFA726;
     --accent:#4FC3F7;
   }
@@ -84,6 +84,7 @@
   .tag.no{color:#f38d80;border-color:#f38d80}
   .tag.due{color:var(--follow);border-color:var(--follow)}
   .tag.cat-towing{color:var(--towing);border-color:var(--towing)}
+  .tag.cat-dealer{color:var(--dealer);border-color:var(--dealer)}
   .tag.cat-body{color:var(--body);border-color:var(--body)}
   .tag.cat-repair{color:var(--repair);border-color:var(--repair)}
   .tag.cat-other{color:var(--other);border-color:var(--other)}
@@ -184,6 +185,7 @@
   <button class="btn small" id="btnSeoTool" title="Run a quick SEO report on any website">SEO Report</button>
   <button class="btn small" id="btnExportMenu">Export ▾</button>
   <button class="btn small" id="btnImport">Import</button>
+  <button class="btn small" id="btnDispatch" title="Key that connects US Tow Dispatch">Dispatch</button>
   <button class="btn small" id="btnLogout" title="Sign out">⎋</button>
 </header>
 
@@ -193,6 +195,7 @@
   <span><i class="dot" style="background:var(--repair)"></i>Repair</span>
   <span><i class="dot" style="background:var(--towing)"></i>Towing</span>
   <span><i class="dot" style="background:var(--body)"></i>Body</span>
+  <span><i class="dot" style="background:var(--dealer)"></i>Dealer</span>
   <span><i class="dot" style="background:var(--visited)"></i>Visited</span>
   <span><i class="dot" style="background:var(--follow)"></i>Follow-up due</span>
   <span class="counts" id="counts"></span>
@@ -227,7 +230,7 @@
         <option value="">All categories</option>
         <option value="repair">Auto repair</option>
         <option value="towing">Towing</option>
-        <option value="body">Body shop</option>
+        <option value="body">Body shop</option><option value="dealer">Dealership</option>
         <option value="other">Other</option>
       </select>
     </div>
@@ -247,7 +250,7 @@
         <select id="aCat">
           <option value="repair">Auto repair</option>
           <option value="towing">Towing</option>
-          <option value="body">Body shop</option>
+          <option value="body">Body shop</option><option value="dealer">Dealership</option>
           <option value="other">Other</option>
         </select>
       </div>
@@ -313,7 +316,7 @@
           <select id="drCat">
             <option value="repair">Auto repair</option>
             <option value="towing">Towing</option>
-            <option value="body">Body shop</option>
+            <option value="body">Body shop</option><option value="dealer">Dealership</option>
             <option value="other">Other</option>
           </select>
         </div>
@@ -439,7 +442,7 @@
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:8px">
           <input id="wlKw" placeholder="Name contains">
           <input id="wlIndustry" placeholder="Industry contains">
-          <select id="wlCat"><option value="">Any category</option><option value="repair">Auto repair</option><option value="towing">Towing</option><option value="body">Body shop</option><option value="other">Other</option></select>
+          <select id="wlCat"><option value="">Any category</option><option value="repair">Auto repair</option><option value="towing">Towing</option><option value="body">Body shop</option><option value="dealer">Dealership</option><option value="other">Other</option></select>
           <select id="wlAlliance"><option value="">Any membership</option><option value="none">No alliance profile</option><option value="member">Alliance member</option></select>
           <input id="wlCity" placeholder="Center city (for radius)">
           <input id="wlRadius" type="number" min="1" placeholder="Radius (miles)">
@@ -508,9 +511,9 @@
 <script>
 (function(){
 "use strict";
-var CAT_LABEL={repair:"Auto repair",towing:"Towing",body:"Body shop",other:"Other"};
-var CAT_LETTER={repair:"R",towing:"T",body:"B",other:"•"};
-var CAT_COLOR={repair:"#2FBF71",towing:"#4FC3F7",body:"#EF5350",other:"#B0BEC5"};
+var CAT_LABEL={repair:"Auto repair",towing:"Towing",body:"Body shop",other:"Other",dealer:"Dealership"};
+var CAT_LETTER={repair:"R",towing:"T",body:"B",other:"•",dealer:"D"};
+var CAT_COLOR={repair:"#2FBF71",towing:"#4FC3F7",body:"#EF5350",other:"#B0BEC5",dealer:"#B388FF"};
 var VISITED_COLOR="#F5E17A", FOLLOW_COLOR="#FFA726";
 var IOS=/iPhone|iPad|iPod/.test(navigator.userAgent);
 var MOBILE=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
@@ -923,7 +926,8 @@ function renderHistory(b){
       +(v.materials?'<span class="tag yes">Materials dropped</span>':'')
       +'<span class="tag '+(v.met?'yes':'no')+'">'+(v.met?'Met owner':'No meet')+'</span>'
       +'<span class="tag '+(v.sale?'yes':'no')+'">'+(v.sale?'Sale':'No sale')+'</span>'
-      +(v.follow_up?'<span class="tag due">Follow up '+esc(v.follow_up)+'</span>':'')+'</div>'
+      +(v.follow_up?'<span class="tag due">Follow up '+esc(v.follow_up)+'</span>':'')
+      +(v.has_card?'<a class="tag yes" target="_blank" href="/api/visits/'+v.id+'/card">Business card</a>':'')+'</div>'
       +(v.notes?'<div class="vn">'+esc(v.notes)+'</div>':'')+'</div>';
   }).join("");
 }
@@ -1680,6 +1684,10 @@ document.getElementById("expToday").onclick=function(){
 };
 
 /* ---------- logout ---------- */
+document.getElementById("btnDispatch").onclick=async function(){
+  try{var r=await api("/api/dispatch-key");window.prompt("Copy this key into US Tow Dispatch → Settings → Shop Visits:",r.key);}
+  catch(e){toast("Could not get the key");}
+};
 document.getElementById("btnLogout").onclick=async function(){
   if(!confirm("Sign out of Blue Collar AI CRM?"))return;
   try{await api("/api/logout",{method:"POST"});}catch(e){}
