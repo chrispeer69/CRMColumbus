@@ -211,6 +211,7 @@ async function init() {
       console.log('Seeded ' + seed.length + ' Columbus shops');
     }
   }
+  await dispatch.init();
 }
 
 /* Fire-and-forget office notification. Point NOTIFY_WEBHOOK_URL at a
@@ -303,8 +304,10 @@ async function insertShop(market, b) {
   return (await pool.query(q, [market, ...shopVals(b)])).rows[0];
 }
 function visitOut(v) {
-  return { id: v.id, shop_id: v.shop_id, when: v.when_ts, materials: v.materials, met: v.met, sale: v.sale, follow_up: v.follow_up, notes: v.notes };
+  return { has_card: !!v.card_image, id: v.id, shop_id: v.shop_id, when: v.when_ts, materials: v.materials, met: v.met, sale: v.sale, follow_up: v.follow_up, notes: v.notes };
 }
+
+const dispatch = require('./dispatch-link')({ app, pool, requireAuth, insertShop });
 
 /* ---------- markets ---------- */
 app.get('/api/markets', requireAuth, async (req, res, next) => {

@@ -1,0 +1,2952 @@
+[
+{
+"name": "Germain Kia of Columbus",
+"address": "1455 Auto Mall Dr, Columbus",
+"zip": "43328",
+"phone": "+1-614-465-0002",
+"web": "http://www.hatfieldkia.com",
+"category": "dealer",
+"lat": 39.923383,
+"lng": -83.125212
+},
+{
+"name": "Hatfield Hyundai",
+"address": "1400 Auto Mall Dr, columbus",
+"zip": "43228",
+"phone": "+1-614-870-9559",
+"web": "https://www.hatfieldhyundai.net/",
+"category": "dealer",
+"lat": 39.923664,
+"lng": -83.123515
+},
+{
+"name": "Central Tire",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.963269,
+"lng": -83.039123
+},
+{
+"name": "Tuffy",
+"address": "65 North Waggoner Road, Blacklick",
+"zip": "43004",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.986627,
+"lng": -82.791739
+},
+{
+"name": "Hatfield Volkswagen",
+"address": "1495 Auto Mall Dr, Columbus",
+"zip": "43228",
+"phone": "+1-800-901-1578",
+"web": "http://www.hatfieldvw.com",
+"category": "dealer",
+"lat": 39.921873,
+"lng": -83.125029
+},
+{
+"name": "Tong Da Auto Body",
+"address": "4100 Indianola Avenue, Columbus",
+"zip": "43214",
+"phone": "+1-614-297-7997",
+"web": "",
+"category": "body",
+"lat": 40.047981,
+"lng": -82.999512
+},
+{
+"name": "Goodyear Tire & Service",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.064097,
+"lng": -83.019847
+},
+{
+"name": "Mercedes-Benz of Easton",
+"address": "4300 Morse Crossing, Columbus",
+"zip": "43219",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.057061,
+"lng": -82.917645
+},
+{
+"name": "Germain Cadillac of Easton",
+"address": "4300 Morse Crossing, Columbus",
+"zip": "43219",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.056283,
+"lng": -82.917703
+},
+{
+"name": "Rollz Auto Service",
+"address": "6467 West Broad Street, Galloway",
+"zip": "43119",
+"phone": "+1-614-870-7900",
+"web": "",
+"category": "repair",
+"lat": 39.950063,
+"lng": -83.173113
+},
+{
+"name": "Tire Discounters",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.141091,
+"lng": -83.092847
+},
+{
+"name": "Ricart Used Car Factory",
+"address": "4255 South Hamilton Road, Groveport",
+"zip": "43125",
+"phone": "+1-614-808-4747",
+"web": "https://www.ricartused.com/",
+"category": "dealer",
+"lat": 39.888115,
+"lng": -82.885609
+},
+{
+"name": "Walmart Tire & Lube",
+"address": "5900 Britton Parkway, Dublin",
+"zip": "43016",
+"phone": "+1-614-717-9644",
+"web": "https://www.walmart.com/store/2471/dublin-oh/whats-new",
+"category": "repair",
+"lat": 40.074773,
+"lng": -83.137753
+},
+{
+"name": "Walmart Tire & Lube",
+"address": "3900 Morse Road, Columbus",
+"zip": "43219",
+"phone": "+1-614-476-2284",
+"web": "https://www.walmart.com/store/2098-columbus-oh",
+"category": "repair",
+"lat": 40.060766,
+"lng": -82.914006
+},
+{
+"name": "Too Short Auto Sales",
+"address": "817 Parsons Avenue, Columbus",
+"zip": "43206",
+"phone": "+1-614-444-1882",
+"web": "",
+"category": "dealer",
+"lat": 39.94699,
+"lng": -82.983107
+},
+{
+"name": "C&L Performance Auto Sales, LLC.",
+"address": "780 Parsons Avenue, Columbus",
+"zip": "43206",
+"phone": "+1-614-725-1535",
+"web": "",
+"category": "dealer",
+"lat": 39.947933,
+"lng": -82.982345
+},
+{
+"name": "Ricart Kia",
+"address": "4255 S Hamilton Rd #210, Groveport",
+"zip": "43125",
+"phone": "+1-614-836-6503",
+"web": "https://www.ricartkia.com/",
+"category": "dealer",
+"lat": 39.891917,
+"lng": -82.888768
+},
+{
+"name": "Cleveland Ave Auto Works",
+"address": "3919 Cleveland Avenue, Columbus",
+"zip": "43224",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.048735,
+"lng": -82.954955
+},
+{
+"name": "Morock's Auto Sales",
+"address": "3932 Cleveland Avenue, Columbus",
+"zip": "43224",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.049138,
+"lng": -82.953657
+},
+{
+"name": "Beechwold Automotive",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.037965,
+"lng": -82.998565
+},
+{
+"name": "TWC MINI Dublin",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.100067,
+"lng": -83.14848
+},
+{
+"name": "TWC BMW Dublin",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.100055,
+"lng": -83.14792
+},
+{
+"name": "J&E Electronics",
+"address": "4252 East Main Street, Columbus",
+"zip": "43213",
+"phone": "+1-614-237-3215",
+"web": "https://www.jandeelectronics.net/",
+"category": "repair",
+"lat": 39.956094,
+"lng": -82.884797
+},
+{
+"name": "U N Auto Tech Inc",
+"address": "5400 Byers Circle East",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.075016,
+"lng": -82.998586
+},
+{
+"name": "Jim's Automotive Electric Service Co",
+"address": "931 Saint Clair Avenue, Columbus",
+"zip": "43201",
+"phone": "+1-614-291-5153",
+"web": "https://www.jaeservice.com/",
+"category": "repair",
+"lat": 39.984,
+"lng": -82.980192
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/plaincity/oil-change-060086.html",
+"category": "repair",
+"lat": 40.11102,
+"lng": -83.187639
+},
+{
+"name": "Toyota West",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.922171,
+"lng": -83.12334
+},
+{
+"name": "Hatfield Suburu",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.924067,
+"lng": -83.125741
+},
+{
+"name": "Hugh White Honda",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.924926,
+"lng": -83.123808
+},
+{
+"name": "Central Ohio Auto Sales",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.027828,
+"lng": -82.959305
+},
+{
+"name": "Boyd's Tire & Service",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.032922,
+"lng": -83.138981
+},
+{
+"name": "Tuffy",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.953553,
+"lng": -83.113265
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/columbus/oil-change-060094.html",
+"category": "repair",
+"lat": 40.0725,
+"lng": -82.863186
+},
+{
+"name": "Lindsay Honda",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.92825,
+"lng": -82.834473
+},
+{
+"name": "Big Boys Auto Repair",
+"address": "967 Oakland Park Avenue, Columbus",
+"zip": "43224",
+"phone": "+1 614-447-8183",
+"web": "",
+"category": "repair",
+"lat": 40.032182,
+"lng": -82.988323
+},
+{
+"name": "Urban Motors",
+"address": "961 East North Broadway, Columbus",
+"zip": "43224",
+"phone": "+1 614-965-4373",
+"web": "http://urbanmotorsohio.com",
+"category": "dealer",
+"lat": 40.032187,
+"lng": -82.988493
+},
+{
+"name": "Mr. Tire",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.956433,
+"lng": -82.921697
+},
+{
+"name": "Tire Guys and Service",
+"address": "1313 Harrisburg Pike, Columbus",
+"zip": "43223",
+"phone": "+1 614 824 4749",
+"web": "",
+"category": "repair",
+"lat": 39.93152,
+"lng": -83.049644
+},
+{
+"name": "Victorian Village Auto Service",
+"address": "1233 North High Street, Columbus",
+"zip": "43201",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.987555,
+"lng": -83.005801
+},
+{
+"name": "AAA Grandview",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.971256,
+"lng": -83.045352
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/delaware/oil-change-060030.html",
+"category": "repair",
+"lat": 40.148847,
+"lng": -82.976382
+},
+{
+"name": "Columbus City Cars",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.038789,
+"lng": -82.952293
+},
+{
+"name": "Discount Tire",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.14905,
+"lng": -82.925798
+},
+{
+"name": "Tuffy Service Center",
+"address": "6853 Cleveland Avenue, Columbus",
+"zip": "43229",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.110146,
+"lng": -82.949868
+},
+{
+"name": "Byers Airport Subaru",
+"address": "401 Hamilton Road",
+"zip": "",
+"phone": "+1-844-851-8814",
+"web": "https://www.columbussubaru.com/",
+"category": "dealer",
+"lat": 39.984384,
+"lng": -82.870151
+},
+{
+"name": "TWC Maserati",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.100262,
+"lng": -83.150492
+},
+{
+"name": "Discount Tires Plus",
+"address": "1455 Schrock Road, Columbus",
+"zip": "43229",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.105013,
+"lng": -82.977423
+},
+{
+"name": "Byers Volvo Cars",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.98287,
+"lng": -82.870954
+},
+{
+"name": "Oxford Automotive",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.088555,
+"lng": -82.925994
+},
+{
+"name": "Westerville Automotive",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.086988,
+"lng": -82.927497
+},
+{
+"name": "KNE Motors",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.085536,
+"lng": -82.927944
+},
+{
+"name": "Royal Five Auto Sales, LLC.",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.081023,
+"lng": -82.928218
+},
+{
+"name": "Discount Auto Repair",
+"address": "4557 Scioto Darby Road, Hilliard",
+"zip": "43026",
+"phone": "+1-614-850-0000",
+"web": "https://www.discountautorepairllc.com/",
+"category": "repair",
+"lat": 40.017772,
+"lng": -83.137527
+},
+{
+"name": "Alternative Auto Repair",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.987617,
+"lng": -83.00913
+},
+{
+"name": "Rivian Service Center",
+"address": "5740 Green Pointe Drive North, Groveport",
+"zip": "43125",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.858907,
+"lng": -82.901174
+},
+{
+"name": "Detailer",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.984899,
+"lng": -83.042592
+},
+{
+"name": "Honest Speed Shop Auto Sales",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.982746,
+"lng": -83.134946
+},
+{
+"name": "Joe's Service Station",
+"address": "80 North State Street, Westerville",
+"zip": "43081",
+"phone": "+1-614-882-9965",
+"web": "https://www.joesservicestationoh.com",
+"category": "repair",
+"lat": 40.128105,
+"lng": -82.932161
+},
+{
+"name": "Ricart Chevrolet",
+"address": "Billingsley Road 2539",
+"zip": "",
+"phone": "",
+"web": "https://www.ricartchevrolet.com",
+"category": "dealer",
+"lat": 40.110388,
+"lng": -83.084744
+},
+{
+"name": "Old Fashion Detailing",
+"address": "111 North High Street, Columbus",
+"zip": "43215",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.964621,
+"lng": -83.001487
+},
+{
+"name": "Tapout Tuning",
+"address": "8430 Estates Court, Plain City",
+"zip": "43064",
+"phone": "+1-614-504-6024",
+"web": "https://www.tapouttuning.com/",
+"category": "repair",
+"lat": 40.12592,
+"lng": -83.209643
+},
+{
+"name": "Madina Truck and Trailer Repair",
+"address": "1515 Harrisburg Pike, Columbus",
+"zip": "43223-3609",
+"phone": "+1-614-668-6076",
+"web": "",
+"category": "repair",
+"lat": 39.926636,
+"lng": -83.057484
+},
+{
+"name": "Wayne's Auto Repair",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.095255,
+"lng": -82.925775
+},
+{
+"name": "Great City Cars LLC",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.094825,
+"lng": -82.925791
+},
+{
+"name": "Firestone Complete Auto Care",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.966412,
+"lng": -82.998319
+},
+{
+"name": "AAA",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.136671,
+"lng": -82.991173
+},
+{
+"name": "Brown's Alignment & Service Center",
+"address": "840 Harrisburg Pike, Columbus",
+"zip": "43223-2527",
+"phone": "+1-614-725-5200",
+"web": "https://brownstires.com",
+"category": "repair",
+"lat": 39.940087,
+"lng": -83.039751
+},
+{
+"name": "Tire Choice",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.030206,
+"lng": -83.117022
+},
+{
+"name": "Buckeye Nissan",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.031506,
+"lng": -83.125297
+},
+{
+"name": "Trader Bud's",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.953929,
+"lng": -83.106966
+},
+{
+"name": "Faslube",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.973977,
+"lng": -83.150991
+},
+{
+"name": "Tuffy Auto Services Center",
+"address": "210 Hornbeam Lane, Lewis Center",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.157558,
+"lng": -83.016429
+},
+{
+"name": "Midas Lewis Center",
+"address": "216 Hornbeam Lane, Lewis Center",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.157502,
+"lng": -83.015829
+},
+{
+"name": "Discount Tire",
+"address": "190 Hornbeam Lane, Lewis Center",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.157584,
+"lng": -83.017041
+},
+{
+"name": "National Tire and Battery",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.059456,
+"lng": -82.909717
+},
+{
+"name": "Germain Lexus of Easton",
+"address": "4130 Morse Crossing, Columbus",
+"zip": "43219",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.053699,
+"lng": -82.91811
+},
+{
+"name": "Discount Tire",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.054481,
+"lng": -82.919163
+},
+{
+"name": "Petty's Auto Service",
+"address": "330 South Washington Avenue, Columbus",
+"zip": "43215",
+"phone": "+1-614-224-5566",
+"web": "https://pettysauto.com/",
+"category": "repair",
+"lat": 39.956974,
+"lng": -82.985411
+},
+{
+"name": "Katz Tires",
+"address": "475 East Main Street, Columbus",
+"zip": "43215",
+"phone": "+1-614-224-1926",
+"web": "https://www.katztires.com/locations/mode/1/475-east-main-street-columbus-oh-43215.aspx",
+"category": "repair",
+"lat": 39.957244,
+"lng": -82.986635
+},
+{
+"name": "Grismer Tire & Auto Service",
+"address": "300 South Fourth Street, Columbus",
+"zip": "43215",
+"phone": "+1-614-221-9770",
+"web": "https://www.grismertire.com",
+"category": "repair",
+"lat": 39.956333,
+"lng": -82.994528
+},
+{
+"name": "Parr Public Safety Equipment",
+"address": "6106 Bausch Road, Columbus",
+"zip": "43119",
+"phone": "+1-614-873-7200",
+"web": "https://parrpse.com/",
+"category": "repair",
+"lat": 39.906087,
+"lng": -83.15831
+},
+{
+"name": "Sears Auto Center",
+"address": "4975 Tuttle Crossing Boulevard, Dublin",
+"zip": "43017",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.07634,
+"lng": -83.127542
+},
+{
+"name": "Jiffy Lube",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.151912,
+"lng": -82.999702
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.151679,
+"lng": -82.998726
+},
+{
+"name": "C.A.R.S @ Polaris",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://www.clintonvilleauto.com/index.html",
+"category": "repair",
+"lat": 40.149278,
+"lng": -82.99753
+},
+{
+"name": "Roby Cars, Inc. Used Cars",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.058548,
+"lng": -83.019268
+},
+{
+"name": "FasLube 10 minute Oil Change",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.061321,
+"lng": -83.019147
+},
+{
+"name": "NTB",
+"address": "2385 Silver Drive, Columbus",
+"zip": "43211",
+"phone": "",
+"web": "https://www.ntb.com/store/oh/columbus/2385-silver-dr-43211/4336",
+"category": "repair",
+"lat": 40.012746,
+"lng": -82.994067
+},
+{
+"name": "AAA Car Care Plus",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.063201,
+"lng": -83.054937
+},
+{
+"name": "Tesla Columbus",
+"address": "4099 Easton Loop West, Columbus",
+"zip": "43219",
+"phone": "+1-614-934-6869",
+"web": "https://www.tesla.com/fr_fr/findus/location/store/columbuseastonloop",
+"category": "dealer",
+"lat": 40.052146,
+"lng": -82.918184
+},
+{
+"name": "ETC Auto Group",
+"address": "3455 Centerpoint Dr., Grove City",
+"zip": "43123",
+"phone": "",
+"web": "http://www.etcautogroup.com/",
+"category": "dealer",
+"lat": 39.905867,
+"lng": -83.082228
+},
+{
+"name": "Monro Muffler Brake",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.093044,
+"lng": -82.925023
+},
+{
+"name": "Tansky Sawmill Toyota",
+"address": "6300 Sawmill Road, Dublin",
+"zip": "43017",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.095472,
+"lng": -83.09059
+},
+{
+"name": "Take 5 Oil Change",
+"address": "6066 Sawmill Road",
+"zip": "",
+"phone": "",
+"web": "https://www.take5.com/locations/oil-change/ohio/dublin/30223/",
+"category": "repair",
+"lat": 40.091283,
+"lng": -83.091269
+},
+{
+"name": "Meineke",
+"address": "5933 Sawmill Road, Columbus",
+"zip": "43017",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.087632,
+"lng": -83.092481
+},
+{
+"name": "Discount Tire",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.084849,
+"lng": -83.091332
+},
+{
+"name": "Germain Honda",
+"address": "6715 Sawmill Road, Dublin",
+"zip": "43017",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.103851,
+"lng": -83.092265
+},
+{
+"name": "Tire Discounters",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.031046,
+"lng": -83.115406
+},
+{
+"name": "National Tire and Battery",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://www.ntb.com/store/oh/hilliard/3700-park-mill-run-dr-43026/4347",
+"category": "repair",
+"lat": 40.029199,
+"lng": -83.119945
+},
+{
+"name": "CarMax",
+"address": "2700 Farmers Drive, Columbus",
+"zip": "43235",
+"phone": "",
+"web": "https://www.carmax.com/stores/7176",
+"category": "dealer",
+"lat": 40.107887,
+"lng": -83.086818
+},
+{
+"name": "Boyd's Tire & Service",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.06582,
+"lng": -83.057286
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/columbus/oil-change-060024.html",
+"category": "repair",
+"lat": 40.146214,
+"lng": -82.961163
+},
+{
+"name": "Sprint Lube",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.093252,
+"lng": -83.018244
+},
+{
+"name": "Meineke",
+"address": "845 Park Road",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.125312,
+"lng": -82.977896
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/powell/oil-change-060015.html",
+"category": "repair",
+"lat": 40.157479,
+"lng": -83.096637
+},
+{
+"name": "Goodyear",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.159156,
+"lng": -83.093063
+},
+{
+"name": "Midas",
+"address": "9595 Galloway Drive, Powell",
+"zip": "43065",
+"phone": "+1 614-210-3118",
+"web": "https://www.midas.com/store/oh/powell/9595-galloway-drive-43065?shopnum=6137",
+"category": "repair",
+"lat": 40.159823,
+"lng": -83.090104
+},
+{
+"name": "Grismer Tire",
+"address": "655 N Wilson Road, Columbus",
+"zip": "43204",
+"phone": "+1-614-276-0065",
+"web": "https://www.grismertire.com/",
+"category": "repair",
+"lat": 39.967111,
+"lng": -83.095788
+},
+{
+"name": "Germain Ford of Columbus",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.113476,
+"lng": -83.089157
+},
+{
+"name": "Byers Subaru Dublin",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.110176,
+"lng": -83.082739
+},
+{
+"name": "Byers Mazda",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.110574,
+"lng": -83.082126
+},
+{
+"name": "Ricart Buick GMC",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://www.ricartbuickgmc.com",
+"category": "dealer",
+"lat": 40.111617,
+"lng": -83.083578
+},
+{
+"name": "Bob-Boyd Lincoln Of Columbus",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.110489,
+"lng": -83.081167
+},
+{
+"name": "Dennis Hyundai of Dublin",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.110776,
+"lng": -83.080253
+},
+{
+"name": "NTB",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://www.ntb.com/store/oh/columbus/2437-billingsley-rd-43235/4340",
+"category": "repair",
+"lat": 40.110444,
+"lng": -83.079617
+},
+{
+"name": "Car Source",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.110463,
+"lng": -83.079133
+},
+{
+"name": "Mark Wahlberg Chevrolet of Worthington",
+"address": "700 East Dublin Granville Road, Worthington",
+"zip": "43229",
+"phone": "",
+"web": "https://markwahlbergchevyworthington.com",
+"category": "dealer",
+"lat": 40.088875,
+"lng": -83.000212
+},
+{
+"name": "Jack Maxton Used Cars",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.088555,
+"lng": -82.999052
+},
+{
+"name": "Toy Barn",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.101247,
+"lng": -83.128106
+},
+{
+"name": "J & B Auto Body & Services",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "body",
+"lat": 40.157852,
+"lng": -83.134358
+},
+{
+"name": "Tire Discounters",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.919109,
+"lng": -83.12931
+},
+{
+"name": "Star Northwest Auto Care",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.996608,
+"lng": -83.048151
+},
+{
+"name": "Miller's Arlington Car Care",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.996076,
+"lng": -83.048312
+},
+{
+"name": "Valvoline",
+"address": "2975 North High Street, Columbus",
+"zip": "43202",
+"phone": "",
+"web": "https://store.vioc.com/oh/columbus/oil-change-060011.html",
+"category": "repair",
+"lat": 40.022743,
+"lng": -83.014119
+},
+{
+"name": "TWC Volkswagen of Dublin",
+"address": "6335 Perimeter Loop Road",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.100416,
+"lng": -83.150835
+},
+{
+"name": "Tire Discounters",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.985467,
+"lng": -82.784494
+},
+{
+"name": "National Tire and Battery",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://www.ntb.com/store/oh/reynoldsburg/8160-e-broad-st-43068/4345",
+"category": "repair",
+"lat": 39.986892,
+"lng": -82.783251
+},
+{
+"name": "Boyd's Tire & Service",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.110002,
+"lng": -82.924133
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/westerville/oil-change-060013.html",
+"category": "repair",
+"lat": 40.112785,
+"lng": -82.926329
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.107307,
+"lng": -82.925492
+},
+{
+"name": "Firestone Complete Auto Care",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.093852,
+"lng": -82.823578
+},
+{
+"name": "Hagge Auto Sales",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.032721,
+"lng": -83.000493
+},
+{
+"name": "Midas",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.075992,
+"lng": -83.019289
+},
+{
+"name": "Monro Muffler Brake & Service",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.074805,
+"lng": -83.018448
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.074821,
+"lng": -83.019272
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.048007,
+"lng": -82.863458
+},
+{
+"name": "A Team Transmission - Huntley",
+"address": "6200-C Huntley Road, Columbus",
+"zip": "43229",
+"phone": "+1-614-848-8484",
+"web": "https://ateamtransmissions.com/",
+"category": "repair",
+"lat": 40.091988,
+"lng": -82.997384
+},
+{
+"name": "Monro Muffler Brake",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.05479,
+"lng": -82.863132
+},
+{
+"name": "Goodyear",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.983873,
+"lng": -82.81506
+},
+{
+"name": "CRASH CHAMPIONS",
+"address": "6250 East Broad Street, Columbus",
+"zip": "43213",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.981817,
+"lng": -82.827997
+},
+{
+"name": "Jiffy Lube",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.982094,
+"lng": -82.816304
+},
+{
+"name": "Mark Wahlberg Chevrolet",
+"address": "3900 West Broad Street, Columbus",
+"zip": "43228",
+"phone": "+1-833-263-6390",
+"web": "https://www.markwahlbergchevy.com/",
+"category": "dealer",
+"lat": 39.954722,
+"lng": -83.105364
+},
+{
+"name": "Haydocy Buick GMC",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.952327,
+"lng": -83.104184
+},
+{
+"name": "Jiffy Lube",
+"address": "535 East Livingston Avenue, Columbus",
+"zip": "43215",
+"phone": "+1-614-221-5823",
+"web": "https://www.jiffylube.com/locations/oh/columbus/1750",
+"category": "repair",
+"lat": 39.951931,
+"lng": -82.984125
+},
+{
+"name": "Krieger Ford",
+"address": "1800 Morse Road, Columbus",
+"zip": "43229",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.061238,
+"lng": -82.970318
+},
+{
+"name": "Bob Caldwell Chrysler Dodge Jeep Ram",
+"address": "1888 Morse Road, Columbus",
+"zip": "43229",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.061245,
+"lng": -82.96863
+},
+{
+"name": "MTK Auto Detailing",
+"address": "807 Parsons Avenue, Columbus",
+"zip": "43206",
+"phone": "+1-614-749-2230",
+"web": "",
+"category": "repair",
+"lat": 39.947281,
+"lng": -82.983149
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.054963,
+"lng": -83.067373
+},
+{
+"name": "Low Cost Cars North",
+"address": "1175 Parsons Avenue, Columbus",
+"zip": "43206",
+"phone": "+1-614-591-4072",
+"web": "https://www.lowcostcarsnorth.com",
+"category": "dealer",
+"lat": 39.93952,
+"lng": -82.983733
+},
+{
+"name": "Parsons Motors",
+"address": "808 Parsons Avenue, Columbus",
+"zip": "43206",
+"phone": "+1-614-929-5770",
+"web": "",
+"category": "dealer",
+"lat": 39.947132,
+"lng": -82.982321
+},
+{
+"name": "Mr. Tire",
+"address": "8500 Pulsar Place, Columbus",
+"zip": "43240",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.141076,
+"lng": -82.966038
+},
+{
+"name": "Firestone Complete Auto Care",
+"address": "8510 Orion Place, Columbus",
+"zip": "43240",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.140959,
+"lng": -82.964587
+},
+{
+"name": "NTB",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://www.ntb.com/store/oh/columbus/8420-lyra-dr-43240/4341",
+"category": "repair",
+"lat": 40.13994,
+"lng": -82.972954
+},
+{
+"name": "Boyd's Polaris Tire & Service",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.156706,
+"lng": -83.001071
+},
+{
+"name": "Tuffy",
+"address": "7854 Smoky Row Road, Columbus",
+"zip": "43235",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.118859,
+"lng": -83.06701
+},
+{
+"name": "Good Grip Tires & Auto Repair",
+"address": "1048 Parsons Avenue, Columbus",
+"zip": "43206",
+"phone": "+1-614-696-4015",
+"web": "https://ggtautorepair.com/",
+"category": "repair",
+"lat": 39.942177,
+"lng": -82.982869
+},
+{
+"name": "Imperial Motors LLC",
+"address": "Parsons Avenue, Columbus",
+"zip": "43206",
+"phone": "+1-614-525-9774",
+"web": "",
+"category": "dealer",
+"lat": 39.939474,
+"lng": -82.982893
+},
+{
+"name": "Hilock Auto Sales",
+"address": "1011 Parsons Avenue, Columbus",
+"zip": "43206",
+"phone": "+1-614-449-5615",
+"web": "",
+"category": "dealer",
+"lat": 39.942933,
+"lng": -82.983293
+},
+{
+"name": "East Auto Service",
+"address": "3374 Olentangy River Road",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.028262,
+"lng": -83.027876
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/hilliard/oil-change-060022.html",
+"category": "repair",
+"lat": 39.984797,
+"lng": -83.150269
+},
+{
+"name": "Tire Discounters",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.943958,
+"lng": -82.794029
+},
+{
+"name": "Tire Discounters",
+"address": "1050 Gemini Place, Columbus",
+"zip": "43240",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.147833,
+"lng": -82.989352
+},
+{
+"name": "Kenworth of Columbus",
+"address": "4039 Lyman Drive, Hilliard",
+"zip": "43026",
+"phone": "",
+"web": "https://www.kenworth.com/dealers/dealer?code=c540",
+"category": "dealer",
+"lat": 40.035098,
+"lng": -83.12948
+},
+{
+"name": "Tuffy",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.032536,
+"lng": -83.135591
+},
+{
+"name": "Grismer Tire & Auto Service Center",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.033512,
+"lng": -83.138705
+},
+{
+"name": "Jiffy Lube",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.034506,
+"lng": -83.016246
+},
+{
+"name": "Monro Muffler Brake",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.954449,
+"lng": -82.829657
+},
+{
+"name": "Miracle Motor Mart",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.955784,
+"lng": -82.864528
+},
+{
+"name": "Cal's",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.955495,
+"lng": -82.866848
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.954791,
+"lng": -82.808261
+},
+{
+"name": "Columbus Car Trader",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.954669,
+"lng": -82.815742
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/columbus/oil-change-060083.html",
+"category": "repair",
+"lat": 39.918907,
+"lng": -83.122628
+},
+{
+"name": "Discount Tire",
+"address": "1710 Stringtown Road, Grove City",
+"zip": "43123",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.87905,
+"lng": -83.040132
+},
+{
+"name": "Brake Discount",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.912624,
+"lng": -82.780103
+},
+{
+"name": "Tuffy",
+"address": "1524 West 5th Avenue",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.989197,
+"lng": -83.047251
+},
+{
+"name": "TWC Audi Dublin",
+"address": "5875 Venture Drive",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.099984,
+"lng": -83.14928
+},
+{
+"name": "The Wyler Collection - Ferrari",
+"address": "6321 Perimeter Loop Road, Dublin",
+"zip": "43017",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.102124,
+"lng": -83.150672
+},
+{
+"name": "Firestone",
+"address": "35 Great Southern Boulevard, Columbus",
+"zip": "43207",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.882619,
+"lng": -83.001869
+},
+{
+"name": "Firestone",
+"address": "6136 S Sunbury Rd, Westerville",
+"zip": "43081-3316",
+"phone": "+16146827672",
+"web": "",
+"category": "repair",
+"lat": 40.083688,
+"lng": -82.894137
+},
+{
+"name": "Goodyear",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.082868,
+"lng": -82.897452
+},
+{
+"name": "Crash Champions",
+"address": "",
+"zip": "",
+"phone": "+1 614-851-8790",
+"web": "https://crashchampions.com/locations/crash-champions-darby-creek",
+"category": "repair",
+"lat": 39.950879,
+"lng": -83.149346
+},
+{
+"name": "Tire Discounters",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.073501,
+"lng": -82.863342
+},
+{
+"name": "Midas",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.071711,
+"lng": -82.861085
+},
+{
+"name": "Mr Tire Auto Service Centers",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.062207,
+"lng": -82.862564
+},
+{
+"name": "Napa Auto Care Center",
+"address": "2661 Northland Plaza Drive, Columbus",
+"zip": "43231",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.083967,
+"lng": -82.947641
+},
+{
+"name": "Tuffy",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.020353,
+"lng": -82.867462
+},
+{
+"name": "Colvins Complete Auto Care",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.085938,
+"lng": -82.952741
+},
+{
+"name": "Spring Tires",
+"address": "",
+"zip": "",
+"phone": "+1-614-523-2350",
+"web": "",
+"category": "repair",
+"lat": 40.086097,
+"lng": -82.953154
+},
+{
+"name": "Bob Caldwell Automotive",
+"address": "2300 East Dublin Granville Road, Columbus",
+"zip": "43231",
+"phone": "+1-614-639-6110",
+"web": "https://www.caldwellusedcars.com",
+"category": "dealer",
+"lat": 40.087025,
+"lng": -82.957182
+},
+{
+"name": "Mr. Tire Auto Service Centers",
+"address": "4636 Karl Road, Columbus",
+"zip": "43229",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.061305,
+"lng": -82.976886
+},
+{
+"name": "Firestone",
+"address": "1796 Morse Road, Columbus",
+"zip": "43229",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.060913,
+"lng": -82.971425
+},
+{
+"name": "Boy-Rad Goodyear Tire & Service",
+"address": "7742 Sawmill Road, Dublin",
+"zip": "43016",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.123894,
+"lng": -83.089389
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.990365,
+"lng": -83.152386
+},
+{
+"name": "Discount Tire",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.990703,
+"lng": -83.1511
+},
+{
+"name": "Tire Choice",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.985884,
+"lng": -83.149334
+},
+{
+"name": "Mr. Tire Auto Service Center",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.099675,
+"lng": -83.120167
+},
+{
+"name": "Fiat",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.099828,
+"lng": -83.127365
+},
+{
+"name": "Jim Keim Ford",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.979856,
+"lng": -83.154423
+},
+{
+"name": "Acura Columbus",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.100389,
+"lng": -83.107613
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/grovecity/oil-change-060087.html",
+"category": "repair",
+"lat": 39.840461,
+"lng": -83.08566
+},
+{
+"name": "Jiffy Lube",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.030316,
+"lng": -83.160849
+},
+{
+"name": "Westerville Automotive Uptown",
+"address": "31 East Main Street, Westerville",
+"zip": "43081",
+"phone": "+1-614-890-6700",
+"web": "https://www.westervilleautomotive.com/",
+"category": "repair",
+"lat": 40.126599,
+"lng": -82.93048
+},
+{
+"name": "Jiffy Lube",
+"address": "2136 Morse Road, Columbus",
+"zip": "43229",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.060426,
+"lng": -82.96224
+},
+{
+"name": "Twins Buick GMC",
+"address": "960 Morse Road, Columbus",
+"zip": "43229",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.062562,
+"lng": -82.993973
+},
+{
+"name": "Pep Boys",
+"address": "1321 Morse Road, Columbus",
+"zip": "43229",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.060067,
+"lng": -82.984393
+},
+{
+"name": "Ford Masheter",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.953642,
+"lng": -82.876056
+},
+{
+"name": "Dave Gill Chevrolet",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.977002,
+"lng": -82.875467
+},
+{
+"name": "FasLube",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.974614,
+"lng": -82.891859
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/whitehall/oil-change-060002.html",
+"category": "repair",
+"lat": 39.973828,
+"lng": -82.892612
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.973676,
+"lng": -82.894406
+},
+{
+"name": "Bexley Car Care",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.948509,
+"lng": -82.940154
+},
+{
+"name": "CarMax",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://www.carmax.com/stores/7283",
+"category": "dealer",
+"lat": 40.059077,
+"lng": -82.920089
+},
+{
+"name": "Meineke",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.031934,
+"lng": -83.133585
+},
+{
+"name": "Goodyear",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.953092,
+"lng": -83.1233
+},
+{
+"name": "Tire Choice Auto Service Centers",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.952977,
+"lng": -83.123064
+},
+{
+"name": "Auto Palace",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.951931,
+"lng": -83.125014
+},
+{
+"name": "Jana Auto Sales",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.951718,
+"lng": -83.13125
+},
+{
+"name": "Tuffy",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.877399,
+"lng": -83.06
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.878551,
+"lng": -83.036974
+},
+{
+"name": "Jeff Wyler Chevrolet",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.860728,
+"lng": -82.830585
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.854587,
+"lng": -82.826839
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/canalwinchester/oil-change-060014.html",
+"category": "repair",
+"lat": 39.850716,
+"lng": -82.829156
+},
+{
+"name": "National Tire and Battery",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://www.ntb.com/store/oh/canal-winchester/6315-prentiss-school-pl-43110/4334",
+"category": "repair",
+"lat": 39.851419,
+"lng": -82.830254
+},
+{
+"name": "Tire Choice",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.85453,
+"lng": -82.828915
+},
+{
+"name": "Tire Discounters",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.898992,
+"lng": -82.882851
+},
+{
+"name": "Midas",
+"address": "4505 Refugee Road, Columbus",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.914729,
+"lng": -82.875415
+},
+{
+"name": "Express Auto Plus",
+"address": "4535 Refugee Road, Columbus",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.914725,
+"lng": -82.875067
+},
+{
+"name": "National Auto Sales",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.915961,
+"lng": -82.881104
+},
+{
+"name": "Pep Boys",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.919355,
+"lng": -82.87928
+},
+{
+"name": "AutoSource",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.91998,
+"lng": -82.879626
+},
+{
+"name": "Tire Choice",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.942438,
+"lng": -82.830447
+},
+{
+"name": "Midas",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.942601,
+"lng": -82.831454
+},
+{
+"name": "Lindsay Acura",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.930498,
+"lng": -82.834458
+},
+{
+"name": "Meineke",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.927863,
+"lng": -82.832248
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.925553,
+"lng": -82.830639
+},
+{
+"name": "Tuffy",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.912753,
+"lng": -82.780781
+},
+{
+"name": "Tire Choice",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.910344,
+"lng": -82.776249
+},
+{
+"name": "Goodyear",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.909396,
+"lng": -82.774987
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/pickerington/oil-change-060018.html",
+"category": "repair",
+"lat": 39.909577,
+"lng": -82.776799
+},
+{
+"name": "Mr. Tire",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.909432,
+"lng": -82.777092
+},
+{
+"name": "Firestone",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.909551,
+"lng": -82.780399
+},
+{
+"name": "Midas",
+"address": "921 Hill Road North, Pickerington",
+"zip": "43147",
+"phone": "+1-614-548-0661",
+"web": "",
+"category": "repair",
+"lat": 39.904998,
+"lng": -82.774458
+},
+{
+"name": "AAA Service Center",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.921711,
+"lng": -82.917128
+},
+{
+"name": "Fine Line Auto Body",
+"address": "2829 Bethel Road, Columbus",
+"zip": "",
+"phone": "",
+"web": "https://www.finelinewow.com/",
+"category": "body",
+"lat": 40.064463,
+"lng": -83.092641
+},
+{
+"name": "Top Auto",
+"address": "3129 Cleveland Avenue, Columbus",
+"zip": "43224",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.031568,
+"lng": -82.964385
+},
+{
+"name": "Citilink Motors",
+"address": "1147 E Weber Road, Columbus",
+"zip": "43211",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.023153,
+"lng": -82.981153
+},
+{
+"name": "Roush Honda",
+"address": "100 West Schrock Road, Westerville",
+"zip": "43081",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.110684,
+"lng": -82.928845
+},
+{
+"name": "Capital Kia",
+"address": "2950 Morse Road, Columbus",
+"zip": "43231",
+"phone": "",
+"web": "https://www.capkia.com/",
+"category": "dealer",
+"lat": 40.059746,
+"lng": -82.941085
+},
+{
+"name": "National Tire and Battery",
+"address": "4800 Sinclair Road, Columbus",
+"zip": "",
+"phone": "+1-330-382-6904",
+"web": "https://www.ntb.com/store/oh/columbus/4800-sinclair-rd-43229-5416/8529",
+"category": "repair",
+"lat": 40.063983,
+"lng": -82.997819
+},
+{
+"name": "Take 5 Oil Change",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.98834,
+"lng": -83.039278
+},
+{
+"name": "Buckeye Auto Resale",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.907493,
+"lng": -82.971564
+},
+{
+"name": "BB Hudson Tires and Auto Repair",
+"address": "2300 Cleveland Avenue, Columbus",
+"zip": "43211",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.013937,
+"lng": -82.966888
+},
+{
+"name": "Germain Jaguar",
+"address": "3867 Morse Road, Columbus",
+"zip": "43219",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.056999,
+"lng": -82.915977
+},
+{
+"name": "Walmart Tire & Lube",
+"address": "8659 Columbus Pike, Lewis Center",
+"zip": "43035",
+"phone": "+1-740-657-1981",
+"web": "https://www.walmart.com/store/2725/lewis-center-oh/whats-new",
+"category": "repair",
+"lat": 40.165973,
+"lng": -83.015789
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/grovecity/oil-change-060001.html",
+"category": "repair",
+"lat": 39.880599,
+"lng": -83.0676
+},
+{
+"name": "Yorkie Auto LLC",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.994727,
+"lng": -82.99874
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.895145,
+"lng": -82.883165
+},
+{
+"name": "Grease Monkey",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.863672,
+"lng": -82.826842
+},
+{
+"name": "Tire Discounters",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.840134,
+"lng": -83.082298
+},
+{
+"name": "Speedco",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.845135,
+"lng": -82.939295
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "https://store.vioc.com/oh/reynoldsburg/oil-change-060089.html",
+"category": "repair",
+"lat": 39.985601,
+"lng": -82.783812
+},
+{
+"name": "Katz Tires",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.904498,
+"lng": -82.881158
+},
+{
+"name": "Zoom Karz",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.916517,
+"lng": -82.863503
+},
+{
+"name": "Central City Tires",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.915684,
+"lng": -82.864165
+},
+{
+"name": "Austin Exhaust",
+"address": "1840 South High Street, Columbus",
+"zip": "43207",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.924559,
+"lng": -82.995161
+},
+{
+"name": "Bill Dovell Motor Car",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.015661,
+"lng": -83.002531
+},
+{
+"name": "SH&AY Auto Sales",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 40.018651,
+"lng": -83.002354
+},
+{
+"name": "Capital Collisions Center",
+"address": "3315 Refugee Road, Columbus",
+"zip": "43232",
+"phone": "",
+"web": "",
+"category": "body",
+"lat": 39.916673,
+"lng": -82.911679
+},
+{
+"name": "Oz's Discount Muffler",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.916403,
+"lng": -82.906742
+},
+{
+"name": "Cars East",
+"address": "3750 Courtright Road, Columbus",
+"zip": "43232",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.916962,
+"lng": -82.896456
+},
+{
+"name": "Meineke",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.917155,
+"lng": -82.893668
+},
+{
+"name": "T&T Motors",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.917918,
+"lng": -82.893932
+},
+{
+"name": "Best Deal Tires",
+"address": "3720 Refugee Road, Columbus",
+"zip": "43232",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.917153,
+"lng": -82.897332
+},
+{
+"name": "Global Auto Leasing",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.833373,
+"lng": -83.000975
+},
+{
+"name": "Tri County",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.95641,
+"lng": -82.77095
+},
+{
+"name": "Modern Cars",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.916355,
+"lng": -82.901634
+},
+{
+"name": "Besson Auto Sales",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.889737,
+"lng": -82.997965
+},
+{
+"name": "AAMCO Transmissions & Total Car Care",
+"address": "6450 East Main Street, Reynoldsburg",
+"zip": "43068",
+"phone": "+16148452587",
+"web": "https://www.aamcoreynoldsburgoh.com/",
+"category": "repair",
+"lat": 39.955399,
+"lng": -82.824848
+},
+{
+"name": "Automotive Technicians",
+"address": "6444 East Main Street, Reynoldsburg",
+"zip": "43068",
+"phone": "+16148617002",
+"web": "https://automotive-technicians.jany.io/",
+"category": "repair",
+"lat": 39.955427,
+"lng": -82.825288
+},
+{
+"name": "Boyd's Tire and Service",
+"address": "7038 Northgate Way, Westerville",
+"zip": "43082",
+"phone": "+1-614-839-2693",
+"web": "",
+"category": "repair",
+"lat": 40.150562,
+"lng": -82.920393
+},
+{
+"name": "Valvoline",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.989356,
+"lng": -83.052227
+},
+{
+"name": "Blagois International Auto",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.993787,
+"lng": -83.069167
+},
+{
+"name": "Mitsubishi",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.97155,
+"lng": -83.043239
+},
+{
+"name": "Premier",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.99167,
+"lng": -83.040021
+},
+{
+"name": "Fine Line Autobody",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "body",
+"lat": 39.991066,
+"lng": -83.0263
+},
+{
+"name": "Costco Tire Center",
+"address": "3888 Stelzer Rd, Columbus",
+"zip": "43219-3044",
+"phone": "",
+"web": "https://tires.costco.com/home?warehouse-name=Easton-OH",
+"category": "repair",
+"lat": 40.053489,
+"lng": -82.905461
+},
+{
+"name": "Caliber Collision",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "body",
+"lat": 39.890955,
+"lng": -82.881403
+},
+{
+"name": "Showroom Auto Sales",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.929316,
+"lng": -82.878732
+},
+{
+"name": "Discount Tire",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.981738,
+"lng": -82.818365
+},
+{
+"name": "Noebull Automotive",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.052661,
+"lng": -83.048667
+},
+{
+"name": "Ohio Wholesale Autosales",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "dealer",
+"lat": 39.945244,
+"lng": -82.892676
+},
+{
+"name": "Terro Tire & Auto Repair",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 39.945444,
+"lng": -82.894584
+},
+{
+"name": "Valvoline Instant Oil Change",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.048579,
+"lng": -82.863643
+},
+{
+"name": "Midas",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.058372,
+"lng": -83.0773
+},
+{
+"name": "Tire Choice",
+"address": "",
+"zip": "",
+"phone": "",
+"web": "",
+"category": "repair",
+"lat": 40.013739,
+"lng": -83.067932
+}
+]
